@@ -4,7 +4,7 @@ Tags: klaviyo, contact form 7, elementor, wpforms, newsletter
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,9 @@ The **Logs** tab shows every delivery with the full request and response.
 7. Settings: your Klaviyo private API key, stored encrypted, and how long logs are kept.
 
 == Changelog ==
+
+= 1.1.1 =
+* Fix: an unticked Ninja Forms checkbox is now sent as empty, so a consent mapping only adds people who ticked it.
 
 = 1.1.0 =
 * New form plugins: Forminator, Ninja Forms and Formidable Forms.

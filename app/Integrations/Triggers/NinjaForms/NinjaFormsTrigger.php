@@ -65,10 +65,19 @@ final class NinjaFormsTrigger extends Trigger {
 			if ( ! is_array( $field ) || ! isset( $field['id'] ) ) {
 				continue;
 			}
-			if ( in_array( (string) ( $field['type'] ?? '' ), NinjaFormsFormScanner::SKIPPED_TYPES, true ) ) {
+			$type = (string) ( $field['type'] ?? '' );
+			if ( in_array( $type, NinjaFormsFormScanner::SKIPPED_TYPES, true ) ) {
 				continue;
 			}
-			$fields[ (string) (int) $field['id'] ] = $this->clean( $field['value'] ?? '' );
+			$value = $field['value'] ?? '';
+			// A single checkbox submits 1 or 0. Unticked must read as empty, so
+			// a consent mapping sees no consent; ticked sends the field's own
+			// "checked" wording.
+			if ( 'checkbox' === $type ) {
+				$checked = (string) ( $field['checked_value'] ?? '' );
+				$value   = '1' === (string) $value || 'on' === (string) $value ? ( '' !== $checked ? $checked : '1' ) : '';
+			}
+			$fields[ (string) (int) $field['id'] ] = $this->clean( $value );
 		}
 
 		if ( ! $fields ) {
