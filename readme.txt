@@ -4,11 +4,11 @@ Tags: klaviyo, contact form 7, elementor, wpforms, newsletter
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms and Gravity Forms submissions to Klaviyo as profiles, subscribed to the lists you choose.
+Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms and Formidable submissions to Klaviyo.
 
 == Description ==
 
@@ -21,13 +21,16 @@ Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms and Gravity Forms subm
 * WPForms (Lite and paid editions)
 * Fluent Forms
 * Gravity Forms
+* Forminator
+* Ninja Forms
+* Formidable Forms
 
 One plugin covers them all: each integration picks a form plugin, then a form, then the Klaviyo fields it fills.
 
 = Why this plugin =
 
 * **Profile fields and custom properties** — map your form's fields to the profile's email, first and last name, phone number, organization, job title, address, external ID and locale, or to the custom properties your account already uses — or type any new name to save an answer as a custom profile property. No renaming form fields to match Klaviyo.
-* **Name parts** — a WPForms, Fluent Forms or Gravity Forms name field offers first and last name separately, so they land in the right Klaviyo fields.
+* **Name parts** — a WPForms, Fluent Forms, Gravity Forms, Forminator or Formidable name field offers first and last name separately, so they land in the right Klaviyo fields.
 * **Lists and consent** — subscribe each person to email marketing on any number of your Klaviyo lists, picked from your account. Klaviyo records the consent, and a list set to double opt-in emails the confirmation link first. Or add them to the lists without marketing consent.
 * **Consent checkbox** — map your form's consent box, and only people who tick it are sent.
 * **Doesn't hold up your form** — on hosts running PHP-FPM or LiteSpeed (most of them), delivery happens after the visitor already has their confirmation, so a slow API doesn't slow your form down.
@@ -36,7 +39,7 @@ One plugin covers them all: each integration picks a form plugin, then a form, t
 
 = What this free version includes =
 
-* Unlimited integrations, across all five form plugins
+* Unlimited integrations, across all eight form plugins
 * Email, first and last name, phone number (international format), organization, job title, address, external ID, locale, and custom profile properties
 * A consent checkbox that decides whether the person is sent
 * Email marketing subscription on any number of lists, each following its own single or double opt-in setting — or list membership without consent
@@ -69,7 +72,7 @@ The bundle includes these open-source libraries:
 * Ant Design 5.29.3 (MIT) — [github.com/ant-design/ant-design](https://github.com/ant-design/ant-design)
 * Ant Design Icons 5.6.1 (MIT) — [github.com/ant-design/ant-design-icons](https://github.com/ant-design/ant-design-icons)
 
-This plugin is built by WPIntegrations and is not affiliated with, endorsed by, or sponsored by Klaviyo, Contact Form 7, Elementor, WPForms, Fluent Forms or Gravity Forms. All names are the trademarks of their respective owners, used here only to describe what the plugin connects.
+This plugin is built by WPIntegrations and is not affiliated with, endorsed by, or sponsored by Klaviyo, Contact Form 7, Elementor, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms. All names are the trademarks of their respective owners, used here only to describe what the plugin connects.
 
 = Requirements =
 
@@ -143,7 +146,7 @@ The **Logs** tab shows every delivery with the full request and response.
 == Screenshots ==
 
 1. Start a new integration: Klaviyo is the destination.
-2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms or Gravity Forms.
+2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms.
 3. Choose the form whose submissions go to Klaviyo.
 4. Map the form's fields to Klaviyo profile fields, the consent checkbox included, then choose lists and whether to subscribe people to email marketing.
 5. Every integration in one list, switched on or off with a click.
@@ -151,6 +154,9 @@ The **Logs** tab shows every delivery with the full request and response.
 7. Settings: your Klaviyo private API key, stored encrypted, and how long logs are kept.
 
 == Changelog ==
+
+= 1.1.0 =
+* New form plugins: Forminator, Ninja Forms and Formidable Forms.
 
 = 1.0.1 =
 * The Pro card on the Settings page now links to the plugin's own page on wpintegrations.net.

@@ -39,7 +39,7 @@ delete_option( 'wpi_klaviyo_recent_shapes' );
 
 // Transients: each form plugin's scan cache, plus Klaviyo list
 // and field caches swept by prefix (they are keyed by a hash of the API key).
-foreach ( array( 'elementor', 'cf7', 'wpforms', 'fluentform', 'gravityforms' ) as $wpi_klaviyo_trigger ) {
+foreach ( array( 'elementor', 'cf7', 'wpforms', 'fluentform', 'gravityforms', 'forminator', 'ninjaforms', 'formidable' ) as $wpi_klaviyo_trigger ) {
 	delete_transient( 'wpi_klaviyo_' . $wpi_klaviyo_trigger . '_forms' );
 }
 // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- uninstall cleanup.
