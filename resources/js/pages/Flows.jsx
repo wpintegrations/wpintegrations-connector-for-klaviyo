@@ -31,6 +31,7 @@ import {
 import { api } from '../api'
 import { formatDate } from '../format'
 import BrandLoader from '../components/BrandLoader'
+import ProHint from '../components/ProHint'
 
 // Groups gated behind a boolean flow setting: offered only while the toggle is
 // on. A group with no entry here is always written.
@@ -1100,6 +1101,11 @@ export default function Flows({ meta, onChanged, onGoToSettings }) {
                 </>
               )}
             </Form.List>
+
+            <ProHint url={meta.pro_url} spot="field-map">
+              Record SMS marketing consent for the phone number, send a Klaviyo event to start your
+              flows, and send only when the answers match.
+            </ProHint>
 
             {detailFlowFields.map(renderFlowField)}
           </div>
