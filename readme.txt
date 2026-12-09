@@ -145,13 +145,12 @@ The **Logs** tab shows every delivery with the full request and response.
 
 == Screenshots ==
 
-1. Start a new integration: Klaviyo is the destination.
-2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms.
-3. Choose the form whose submissions go to Klaviyo.
-4. Map the form's fields to Klaviyo profile fields, the consent checkbox included, then choose lists and whether to subscribe people to email marketing.
-5. Every integration in one list, switched on or off with a click.
-6. The delivery log shows what reached Klaviyo.
-7. Settings: your Klaviyo private API key, stored encrypted, and how long logs are kept.
+1. Start a new integration and pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms.
+2. Choose the form whose submissions go to Klaviyo.
+3. Map the form's fields to Klaviyo profile fields, the consent checkbox included, then choose lists and whether to subscribe people to email marketing.
+4. Every integration in one list, switched on or off with a click.
+5. The delivery log shows what reached Klaviyo.
+6. Settings: your Klaviyo private API key, stored encrypted, and how long logs are kept.
 
 == Changelog ==
 
