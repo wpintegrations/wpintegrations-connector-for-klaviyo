@@ -9,6 +9,7 @@ use WPIntegrations\KlaviyoConnector\Http\Controllers\ConnectionController;
 use WPIntegrations\KlaviyoConnector\Http\Controllers\FlowController;
 use WPIntegrations\KlaviyoConnector\Http\Controllers\LogController;
 use WPIntegrations\KlaviyoConnector\Http\Controllers\MetaController;
+use WPIntegrations\KlaviyoConnector\Http\Controllers\ReviewController;
 use WPIntegrations\KlaviyoConnector\Http\Controllers\SettingsController;
 
 defined( 'ABSPATH' ) || exit;
@@ -30,6 +31,8 @@ return static function ( WPIntegrations\KlaviyoConnector\Http\Router $router ): 
 	$router->get( '/logs', array( LogController::class, 'index' ) );
 	$router->post( '/logs/delete', array( LogController::class, 'destroy' ) );
 	$router->post( '/logs/clear', array( LogController::class, 'clear' ) );
+
+	$router->post( '/review/dismiss', array( ReviewController::class, 'dismiss' ) );
 
 	$router->get( '/settings', array( SettingsController::class, 'show' ) );
 	$router->post( '/settings', array( SettingsController::class, 'update' ) );

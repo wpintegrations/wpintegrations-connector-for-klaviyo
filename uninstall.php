@@ -36,6 +36,7 @@ delete_option( 'wpi_klaviyo_settings' );
 delete_option( 'wpi_klaviyo_version' );
 delete_option( 'wpi_klaviyo_migrations' );
 delete_option( 'wpi_klaviyo_recent_shapes' );
+delete_option( 'wpi_klaviyo_review_dismissed' );
 
 // Transients: each form plugin's scan cache, plus Klaviyo list
 // and field caches swept by prefix (they are keyed by a hash of the API key).

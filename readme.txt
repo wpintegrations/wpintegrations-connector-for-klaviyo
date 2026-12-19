@@ -4,7 +4,7 @@ Tags: klaviyo, contact form 7, elementor, wpforms, gravity forms
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -157,6 +157,9 @@ The **Logs** tab shows every delivery with the full request and response.
 6. Settings: your Klaviyo private API key, stored encrypted, and how long logs are kept.
 
 == Changelog ==
+
+= 1.1.4 =
+* New: after several deliveries in a row have worked, the plugin's own screen asks once for a review. Close it and it does not come back.
 
 = 1.1.3 =
 * Tweak: a short line in the field map, and in the log after a failed delivery, says what the Pro version adds there.
